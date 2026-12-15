@@ -2,7 +2,16 @@
 
 ## Unreleased
 
-Nothing yet.
+### Updated libraries
+
+| Library | Before | Now |
+| --- | --- | --- |
+| Bootstrap | 5.3.8 | 5.3.9 |
+| Popper | 2.11.8 | 2.11.8, already the latest |
+
+### Internal
+
+- Tests: the JVM tests run on JUnit 6 (Jupiter) and use [GwtMockito](https://github.com/themarioga/gwtmockito) 2.0.0 for the code that calls `GWT.create()`, such as the validators. The `GWTTestCase` tests that check the real DOM keep running with `-P test` on JUnit 4 and the vintage engine.
 
 ## 0.4.0 (2026-10-08)
 

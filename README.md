@@ -7,7 +7,7 @@ Add GWTBootstrap5 to your project as a Maven dependency from Maven Central.
 <dependency>
   <groupId>io.github.gwtbootstrap5</groupId>
   <artifactId>gwtbootstrap5</artifactId>
-  <version>0.4.0</version>
+  <version>0.5.0</version>
 </dependency>
 ```
 
@@ -15,6 +15,8 @@ Add GWTBootstrap5 to your project as a Maven dependency from Maven Central.
 0.4.0 removes the APIs deprecated in 0.3.1, moves the extras to jQuery 4, and gives each date picker and select engine its own GWT module: apps that inherit the engine's `...Resources` or `...URL` module don't change. See [UPGRADING.md](UPGRADING.md) for the breaking changes of each version and how to update your code.
 
 ### Final Release
+* 0.5.0 - Released on 2026-12-15.
+  * Based on Bootstrap v5.3.9. Tests on JUnit 6 and GwtMockito.
 * 0.4.0 - Released on 8 October 2026.
   * Based on Bootstrap v5.3.8. Choices.js and Slim Select as select engines, each date picker and select engine in its own module, jQuery 4 in the extras, the Bootstrap 5.3 options and classes that had no API.
 * 0.3.1 - Released on 7 October 2026.

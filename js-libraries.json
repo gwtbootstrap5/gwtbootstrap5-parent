@@ -10,7 +10,7 @@
     {
       "name": "Bootstrap",
       "npm": "bootstrap",
-      "version": "5.3.8",
+      "version": "5.3.9",
       "repo": "gwtbootstrap5",
       "references": [
         {"path": "gwtbootstrap5/src/main", "regex": "bootstrap[-@](\\d+\\.\\d+\\.\\d+)"}
